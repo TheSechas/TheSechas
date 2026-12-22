@@ -18,3 +18,4 @@ Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR). Ac
 
 - [Monitorización en AWS](https://github.com/TheSechas/TFC): monitorización de una instancia EC2 con CloudWatch y alertas mediante SNS, Lambda y Telegram.
 - [Portfolio web](https://github.com/TheSechas/ResponsivePortofolioDesing): portfolio adaptable desarrollado con HTML, CSS y JavaScript.
+- [GameStore](https://github.com/TheSechas/GameStore): tienda de videojuegos ficticia con catálogo interactivo, filtros y carrito de compra. [Ver demo online](https://thesechas.github.io/GameStore/).
