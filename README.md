@@ -1,22 +1,22 @@
-## Hola, mi nombre es Sergio González García👋
+# Sergio González García
 
-[<img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />](https://www.linkedin.com/in/sergio-gonz%C3%A1lez-garc%C3%ADa-56796523a/) [<img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />](mailto:sergiogg20012003@gmail.com)
+**Administrador de Sistemas Junior** · A Coruña
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=thesechas&label=Profile%20views&color=17deee&style=flat" alt="thesechas" /> </p>
+Técnico superior en ASIR, con beca de IT en Prosegur (soporte, Windows 11, Intune y Azure).
 
-### Administrador de Sistemas y con conocimientos en desarrollador web/software
+*Junior systems administrator based in A Coruña, Spain.*
 
-[![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UCSgtyhPKyB8CLCUDKBt3pSw?style=social)](https://youtube.com/TheSechas?sub_confirmation=1)
-[![Twitch Status](https://img.shields.io/twitch/status/thesechas?style=social)](https://twitch.com/thesechas)
-[![Twitter Follow](https://img.shields.io/twitter/follow/thesechas?style=social)](https://twitter.com/thesechas)
-![GitHub Followers](https://img.shields.io/github/followers/thesechas?style=social)
-![GitHub Followers](https://img.shields.io/github/stars/thesechas?style=social)
+[Portfolio](https://thesechas.github.io/ResponsivePortofolioDesing/) · [LinkedIn](https://www.linkedin.com/in/sergio-gonz%C3%A1lez-garc%C3%ADa-56796523a) · [Email](mailto:sergiogg20012003@gmail.com)
 
-## Sobre mi
+## Tecnologías
 
-- 🌱 I’m currently learning DevOps, English.
+- **Sistemas:** Windows 11 / Server, Linux (Ubuntu, Arch), Intune, Azure
+- **Conocimientos básicos:** PowerShell, Bash, AWS, Docker / Podman, Active Directory, redes TCP/IP, HTML, CSS, JavaScript, SQL
 
-### ⚙️ &nbsp;GitHub Analytics
+## Proyectos destacados
+
+- [Monitorización en AWS](https://github.com/TheSechas/TFC): CloudWatch, SNS, Lambda y Telegram
+- [Portfolio web](https://github.com/TheSechas/ResponsivePortofolioDesing)
 
 <p align="center">
 <a href="https://github.com/TheSechas">
