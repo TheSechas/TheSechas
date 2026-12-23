@@ -8,11 +8,17 @@ Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR). Ac
 
 ## Tecnologías
 
-- **Sistemas:** Windows 11 / Server, Linux (Ubuntu, Arch)
-- **Administración:** Azure, Intune, Active Directory
-- **Automatización:** PowerShell, Bash
-- **Cloud y virtualización:** AWS, Docker, Podman, VirtualBox
-- **Redes y desarrollo:** TCP/IP, HTML, CSS, JavaScript, SQL
+| Área | Tecnologías |
+|---|---|
+| Sistemas operativos | Windows 10/11, Windows Server, Linux (Ubuntu, Arch) |
+| Administración de sistemas | Active Directory, usuarios y grupos, GPO, DNS, DHCP, SSH |
+| Cloud y gestión | Azure, Microsoft Intune, AWS, CloudWatch, IAM, Helix |
+| Virtualización y contenedores | VirtualBox, Docker, Podman |
+| Scripting y programación | PowerShell, Bash, Python |
+| Redes | TCP/IP, direccionamiento IP, subnetting, VLAN, servicios de red |
+| Bases de datos | SQL, MySQL, Elasticsearch |
+| Desarrollo web | HTML5, CSS3, JavaScript |
+| Seguridad | Fundamentos de ciberseguridad, seguridad de sistemas y bases de datos |
 
 ## Proyectos destacados
 
