@@ -23,5 +23,6 @@ Técnico Superior en Administración de Sistemas Informáticos en Red (ASIR). Ac
 ## Proyectos destacados
 
 - [Monitorización en AWS](https://github.com/TheSechas/TFC): monitorización de una instancia EC2 con CloudWatch y alertas mediante SNS, Lambda y Telegram.
+- [pfSense y WireGuard](https://github.com/TheSechas/laboratorio-pfsense-wireguard): laboratorio de seguridad de red con reglas de firewall por departamento y horario, y una VPN entre cliente y servidor.
 - [Portfolio web](https://github.com/TheSechas/ResponsivePortofolioDesing): portfolio adaptable desarrollado con HTML, CSS y JavaScript.
 - [GameStore](https://github.com/TheSechas/GameStore): tienda de videojuegos ficticia con catálogo interactivo, filtros y carrito de compra. [Ver demo online](https://thesechas.github.io/GameStore/).
